@@ -25,7 +25,7 @@ export default (()=>{
     const mon3 = document.createElement('a-monitor');
     mon3.setAttribute('type','gray');
     mon3.setAttribute('color','hotpink');
-    mon3.object3D.position.set(-7, 0.1, 1);
+    mon3.object3D.position.set(-7, 0.1, 3);
     mon3.setAttribute('rotation','0 90 0');
     CS1.scene.appendChild(mon3);
     CS1.log('Hello on the gray channel!','gray');
