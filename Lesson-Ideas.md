@@ -2,7 +2,6 @@
 ____
 ```
 
- 
 export default (()=>{
  
   document.addEventListener('gameStart',e=>{
@@ -43,18 +42,24 @@ export default (()=>{
     },
  
     init: function(){
-      let url,posZ;
+      let url,posX,posY,posZ;
       switch(this.data.type){
         case 'gray':
          url = 'https://cdn.glitch.com/b9d48379-1407-4182-9065-97e7d3b2b2fe%2Fmonitor1.glb?v=1571491705385';
+         posX = -0.2;
+         posY = 2.4;
          posZ = 0.2;
          break;
         case 'green':
          url = 'https://cdn.glitch.com/b9d48379-1407-4182-9065-97e7d3b2b2fe%2Fmonitor2.glb?v=1571492051012';
-         posZ = 0.2;
+          posX = 0.0;
+          posY = 1.9;
+          posZ = 0.2;
          break;
         case 'purple':
           url = 'https://cdn.glitch.com/76fbb411-d921-400e-9dc6-ee5c0f54d76a%2Fpurple_monitor.glb?v=1573050389507';
+          posX = -0.3;
+          posY = 2.54;
           posZ = 0.4;
           break;
       }
@@ -65,7 +70,7 @@ export default (()=>{
       log.setAttribute('log',`max:10;channel:${this.data.type}`);
       log.setAttribute('geometry','primitive:plane;width:2.7;height:1.6');
       log.setAttribute('material','opacity:0');
-      log.object3D.position.set(0,1.397,posZ);//0 1.397 0.162
+      log.object3D.position.set(posX,posY,posZ);//posY original 1.397
       log.setAttribute('text',`color:${this.data.color}`);
       model.appendChild(log);
       this.el.appendChild(model);
