@@ -47,19 +47,19 @@ export default (()=>{
         case 'gray':
          url = 'https://cdn.glitch.com/b9d48379-1407-4182-9065-97e7d3b2b2fe%2Fmonitor1.glb?v=1571491705385';
          posX = -0.2;
-         posY = 2.4;
+         posY = 1.7;
          posZ = 0.2;
          break;
         case 'green':
          url = 'https://cdn.glitch.com/b9d48379-1407-4182-9065-97e7d3b2b2fe%2Fmonitor2.glb?v=1571492051012';
           posX = 0.0;
-          posY = 1.9;
+          posY = 1.416;
           posZ = 0.2;
          break;
         case 'purple':
           url = 'https://cdn.glitch.com/76fbb411-d921-400e-9dc6-ee5c0f54d76a%2Fpurple_monitor.glb?v=1573050389507';
           posX = -0.3;
-          posY = 2.54;
+          posY = 1.811;
           posZ = 0.4;
           break;
       }
