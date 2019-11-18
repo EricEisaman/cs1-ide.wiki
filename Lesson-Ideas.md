@@ -129,6 +129,7 @@ def game_start(e):
 window.document.addEventListener('gameStart', game_start)
 
 ```
+____
 
 **Simple Animate Component**
 ___
