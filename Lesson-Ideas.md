@@ -130,7 +130,8 @@ window.document.addEventListener('gameStart', game_start)
 
 ```
 
-** Simple Animate Component **
+**Simple Animate Component**
+___
 ```
 export default (()=>{
   
