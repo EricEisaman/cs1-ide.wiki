@@ -1,4 +1,4 @@
-**Render Order Lesson**
+**Render Order**
 
 ___
 
