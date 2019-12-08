@@ -20,6 +20,7 @@ document.addEventListener('gameStart',e=>{
     const p = e.detail.player.object3D.position;
     console.log(p);
     CS1.myPlayer.components.particles.fireAt('energy',p);
+    CS1.myPlayer.components.particles.fireAt('star',p);
   });
     
   
