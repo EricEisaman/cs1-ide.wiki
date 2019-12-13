@@ -3,6 +3,7 @@ ____
 
 ```
 export default (() => {
+
   function shaderfrogSphere(offset,shaderName) {
     shaderName = shaderName || 'Thruster_Shader';
     const t = document.createElement("a-sphere");
