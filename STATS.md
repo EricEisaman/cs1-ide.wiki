@@ -7,7 +7,7 @@ ____
 
 ```DATABASE_API_PROPERTIES="cheese"```
 
-**src/core/stats/stats.js**
+**src/stats/stats.js**
 ```
 CS1.stats.cheeseDial = new RingDial({
         container: containers.top,
