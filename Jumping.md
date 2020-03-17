@@ -59,7 +59,7 @@ document.addEventListener('gameStart',e=>{
       type: 'dust',
       pos: CS1.myPlayer.object3D.position
     });
-    
+    CS1.socket.emit('anim','jump');
   });
   
   CS1.myPlayer.addEventListener('land', e=>{
