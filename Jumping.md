@@ -1,4 +1,4 @@
-**Jumping**
+**Jumping with Sound**
 ___
 
 ```
@@ -27,8 +27,8 @@ document.addEventListener('gameStart',e=>{
 ```
 
 
-## Jump integrated with particles, jump animation, and render order of entities with some transparency
-
+**Jump with Particles, Bone Animation, and Render Order**
+___
 ```
 
 import particles from '../../aps/particles';
