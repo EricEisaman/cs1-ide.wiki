@@ -1,3 +1,22 @@
+**Simple Jumping**
+___
+
+```
+export default(()=>{
+  
+document.addEventListener('gameStart',e=>{
+    
+  CS1.myPlayer.setAttribute('jump','');
+       
+});  
+
+  
+})()
+
+
+```
+
+
 **Jumping with Sound**
 ___
 
